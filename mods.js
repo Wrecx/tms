@@ -11143,4 +11143,12 @@ const mods = [
     type: "Addon",
     downloadLink: "https://www.moddb.com/games/amnesia-the-dark-descent/addons/linux-native-enhanced-executable"
   }
+  ,
+  {
+    title: "Doctor's NightVision from Cry Of Fear",
+    author: "Montano4ka",
+    releaseDate: "2026-11-27",
+    type: "Addon",
+    downloadLink: "https://www.moddb.com/mods/doctors-nightvision-from-cry-of-fear/addons/doctor-mode-for-amnesia"
+  }
 ];
