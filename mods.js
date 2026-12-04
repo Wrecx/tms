@@ -11155,8 +11155,24 @@ const mods = [
   {
     title: "Castle Wackersberg 2",
     author: "headlesscyborg",
-    releaseDate: "2026-12-05",
+    releaseDate: "2026-12-04",
     type: "Custom Story",
     downloadLink: "https://www.moddb.com/mods/castle-wackersberg-2/downloads/castle-wackersberg-2-the-source-of-evil"
+  }
+  ,
+  {
+    title: "Vellhaus",
+    author: "MYAH",
+    releaseDate: "2026-11-07",
+    type: "Custom Story",
+    downloadLink: "https://steamcommunity.com/sharedfiles/filedetails/?id=3835628462"
+  }
+  ,
+  {
+    title: "Dark, Not Distressed",
+    author: "๖James is a Girl🕷👁🐑",
+    releaseDate: "2026-12-04",
+    type: "Custom Story",
+    downloadLink: "https://steamcommunity.com/sharedfiles/filedetails/?id=3850757947"
   }
 ];
