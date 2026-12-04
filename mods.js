@@ -11151,4 +11151,12 @@ const mods = [
     type: "Addon",
     downloadLink: "https://www.moddb.com/mods/doctors-nightvision-from-cry-of-fear/addons/doctor-mode-for-amnesia"
   }
+  ,
+  {
+    title: "Castle Wackersberg 2",
+    author: "headlesscyborg",
+    releaseDate: "2026-12-05",
+    type: "Custom Story",
+    downloadLink: "https://www.moddb.com/mods/castle-wackersberg-2/downloads/castle-wackersberg-2-the-source-of-evil"
+  }
 ];
