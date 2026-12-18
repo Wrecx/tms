@@ -5318,7 +5318,7 @@ const mods = [
     author: "Morvis1",
     releaseDate: "2017-09-22",
     type: "Custom Story",
-    downloadLink: "https://www.moddb.com/mods/geta/downloads/geta"
+    downloadLink: "https://www.moddb.com/mods/bavarian-tales-geta/downloads/bavarian-tales-geta-en"
   }
   ,
   {
