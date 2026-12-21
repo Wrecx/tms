@@ -11183,4 +11183,12 @@ const mods = [
     type: "Custom Story",
     downloadLink: "https://www.moddb.com/mods/mtembo/downloads/runtime-demo"
   }
+  ,
+  {
+    title: "HPL2 Toolhub - All-in-One Amnesia Editor Suite",
+    author: "Rostarn",
+    releaseDate: "2026-12-21",
+    type: "Addon",
+    downloadLink: "https://www.moddb.com/mods/hpl2-toolhub-all-in-one-amnesia-editor-suite/downloads"
+  }
 ];
