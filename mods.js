@@ -11175,4 +11175,12 @@ const mods = [
     type: "Custom Story",
     downloadLink: "https://steamcommunity.com/sharedfiles/filedetails/?id=3850757947"
   }
+  ,
+  {
+    title: "MTEMBO Runtime Demo",
+    author: "Psycrieye",
+    releaseDate: "2026-12-19",
+    type: "Custom Story",
+    downloadLink: "https://www.moddb.com/mods/mtembo/downloads/runtime-demo"
+  }
 ];
