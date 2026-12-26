@@ -11191,4 +11191,28 @@ const mods = [
     type: "Addon",
     downloadLink: "https://www.moddb.com/mods/hpl2-toolhub-all-in-one-amnesia-editor-suite/downloads"
   }
+  ,
+  {
+    title: "Edmund's Christmas Tale",
+    author: "ezSonix",
+    releaseDate: "2026-12-24",
+    type: "Custom Story",
+    downloadLink: "https://www.moddb.com/mods/edmunds-christmas-tale/downloads/edmunds-christmas-tale-cinematic-version-v21"
+  }
+  ,
+  {
+    title: "Edmund's Christmas Tale",
+    author: "ezSonix",
+    releaseDate: "2026-12-24",
+    type: "Custom Story",
+    downloadLink: "https://www.moddb.com/mods/edmunds-christmas-tale/downloads/edmunds-christmas-tale-cinematic-version-v21"
+  }
+  ,
+  {
+    title: "Amnesia: The Dark Descent - Remastered (2.0)",
+    author: "Florian.",
+    releaseDate: "2026-12-25",
+    type: "Custom Story",
+    downloadLink: "https://www.moddb.com/mods/amnesia-the-dark-descent-remastered-201/downloads/remastered-20-v10"
+  }
 ];
